@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Skim</string>
+    <string name="listener_label">Skim notifications</string>
+
+    <string name="power_start">Start overlay</string>
+    <string name="power_pause">Pause overlay</string>
+
+    <string name="status_paused">Paused</string>
+    <string name="status_access_needed">Access needed</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_active">Overlay active</string>
+    <string name="status_locked">Screen locked</string>
+    <string name="status_disconnected">Notification listener disconnected</string>
+    <string name="status_error">Overlay unavailable</string>
+
+    <string name="error_native_unavailable">The session core is unavailable. Rebuild or reinstall the app.</string>
+    <string name="error_reducer">The session core reported an error. Tap the power button to try again.</string>
+    <string name="error_overlay">Android didn\'t allow the overlay window. Tap the power button to try again.</string>
+
+    <string name="permission_notification_access">Notification access</string>
+    <string name="permission_overlay">Display over other apps</string>
+    <string name="permission_allowed">Allowed</string>
+    <string name="permission_allow">Allow</string>
+    <string name="permission_row_accessibility_granted">%1$s, %2$s. Opens system settings.</string>
+    <string name="permission_row_accessibility_missing">%1$s, %2$s. Opens system settings.</string>
+
+    <string name="home_explanation">Android grants notification access broadly. Skim reads only Discord notifications, and replies go through Discord when its notification includes a reply action.</string>
+    <string name="home_footer">Messages stay in memory. Images load from their hosts.</string>
+
+    <string name="notice_permissions_required">Allow both permissions first.</string>
+    <string name="notice_settings_unavailable">Couldn\'t open system settings.</string>
+
+    <string name="bubble_expand">Expand chat</string>
+    <string name="bubble_expand_unread">Expand chat, %1$d unread</string>
+    <string name="badge_overflow">9+</string>
+    <string name="action_move_edge">Move to other edge</string>
+    <string name="action_collapse">Collapse</string>
+    <string name="channel_mark">#</string>
+    <string name="media_description">Image attachment</string>
+    <string name="media_unavailable">Image unavailable</string>
+    <string name="action_send">Send reply</string>
+    <string name="action_stop">Turn off overlay</string>
+    <string name="action_open_discord">Open Discord</string>
+
+    <string name="recent_chats">Recent chats</string>
+    <string name="waiting_title">Waiting for a Discord notification.</string>
+    <string name="waiting_subtitle">Only notifications received by Android appear here.</string>
+    <string name="composer_hint">Reply…</string>
+    <string name="draft_kept">Reply unavailable. Draft kept until you close this chat.</string>
+    <string name="draft_stale">Conversation changed. Tap send again to confirm.</string>
+    <string name="new_messages">Jump to latest</string>
+
+    <string name="notice_reply_unavailable">Reply unavailable. Draft kept until you close this chat.</string>
+    <string name="notice_reply_failed">Couldn\'t hand reply to Discord. Draft kept until you close this chat.</string>
+    <string name="notice_discord_unavailable">Couldn\'t open Discord.</string>
+
+    <string name="message_accessibility">%1$s, %2$s</string>
+    <string name="message_accessibility_with_sender">%1$s, %2$s: %3$s</string>
+    <string name="thread_accessibility">%1$s %2$s. %3$s</string>
+    <string name="thread_accessibility_unread">%1$d unread.</string>
+</resources>

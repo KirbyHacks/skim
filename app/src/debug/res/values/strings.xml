@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="debug_title">slipstream debug</string>
+    <string name="debug_report_heading">Capability report (booleans and counts only)</string>
+    <string name="debug_feed_reply">Feed reply test thread</string>
+    <string name="debug_feed_squad">Feed squad thread</string>
+    <string name="debug_update_squad">Feed newer squad message</string>
+    <string name="debug_feed_link">Feed public Tenor link</string>
+    <string name="debug_feed_second">Feed second thread</string>
+    <string name="debug_feed_third">Feed third thread</string>
+    <string name="debug_feed_ignored">Feed ignored events</string>
+    <string name="debug_clear">Clear synthetic events</string>
+    <string name="debug_refresh">Refresh report</string>
+    <string name="debug_feed_media">Feed avatar and GIF thread</string>
+    <string name="debug_hint">Synthetic replies go only to the local test receiver, never to Discord.</string>
+</resources>

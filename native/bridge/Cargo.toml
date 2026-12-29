@@ -1,0 +1,16 @@
+[package]
+name = "slipstream-bridge"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[lib]
+name = "slipstream_bridge"
+crate-type = ["cdylib"]
+
+[dependencies]
+slipstream-core = { path = "../core" }
+jni = "=0.22.5"
+
+[dev-dependencies]
+serde_json = "=1.0.157"
